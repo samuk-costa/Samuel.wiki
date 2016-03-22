@@ -1,1 +1,1 @@
-## Pedr'K, um texto desse tamanho ja ta bom!
+## Pedru'K, um texto desse tamanho ja ta bom!
