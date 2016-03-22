@@ -1,1 +1,1 @@
-## Welcome to the Samuel wiki!
+## Pedr'K, um texto desse tamanho ja ta bom!
