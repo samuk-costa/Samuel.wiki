@@ -1,1 +1,1 @@
-Welcome to the Samuel wiki!
+## Welcome to the Samuel wiki!
